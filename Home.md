@@ -21,11 +21,11 @@ https://trello.com/b/m2zDpKVQ/project-management
 
 ### Items
 
-- [ ] GET /items - get all items (in active trades) (parameters as search terms)
-- [ ] POST /items - create new item
-- [ ] GET /items/{ItemId} - get specific item
-- [ ] PATCH /items/{ItemId} - modify item
-- [ ] DELETE /items/{ItemId} - delete item
+- [X] GET /items - get all items (in active trades) (parameters as search terms)
+- [X] POST /items - create new item
+- [X] GET /items/{ItemId} - get specific item
+- [X] PATCH /items/{ItemId} - modify item
+- [X] DELETE /items/{ItemId} - delete item
 
 ### Trades
 
