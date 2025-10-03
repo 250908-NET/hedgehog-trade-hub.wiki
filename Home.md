@@ -107,8 +107,8 @@ https://trello.com/b/m2zDpKVQ/project-management
 
 ## ERD
 
-![ERD](erdmk2.png)
+![ERD](https://github.com/250908-NET/hedgehog-trade-hub/blob/ae9ce259c8e0e98d16e55ab62f8fcfb93ea70c6a/erdmk2.png)
 
 ## Wireframe
 
-![Wireframe](wireframemk1.png)
+![Wireframe](https://github.com/250908-NET/hedgehog-trade-hub/blob/ae9ce259c8e0e98d16e55ab62f8fcfb93ea70c6a/wireframemk1.png)
