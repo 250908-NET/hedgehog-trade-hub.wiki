@@ -8,7 +8,6 @@ A hub for users to trade items.
 https://trello.com/b/m2zDpKVQ/project-management
 
 ## Endpoints
-
 ### Users
 
 - [ ] GET /users - get all users (admin only?)
