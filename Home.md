@@ -15,4 +15,5 @@ A hub for users to trade items.
 
 ## Wireframe
 
-![Wireframe](https://github.com/250908-NET/hedgehog-trade-hub/blob/ae9ce259c8e0e98d16e55ab62f8fcfb93ea70c6a/wireframemk1.png)
+<img width="653" height="790" alt="image" src="https://github.com/user-attachments/assets/62c25feb-f5c2-4c04-8fad-659082ccaa23" />
+
