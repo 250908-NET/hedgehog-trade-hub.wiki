@@ -1,34 +1,32 @@
-Create offers
+# 1. Jason
 
-1. Jason
+* Introductions
+* Tech stack
+* Item search/homepage
 
-Introductions
-Tech stack
-Item search/homepage
+# 2/3. Nizar AND Chishimba
 
-2. Nizar OR
-3. Chishimba
+* Authorization 
+* Authentication
+* Role-based access
+* Registration
+* Login
 
-Authorization 
-Authentication
-Role-based access
-Registration
-Login
+# 4. Sneha
 
-4. Sneha
+* Add items
+* Create trade
+* Add items to trade
 
-Add items
-Create trade
-Add items to trade
+# 5. Abdelmajid
 
-5. Abdelmajid
+* Create offers
+* Accept/reject trade
 
-Accept/reject trade
+# 6. Tevin
 
-6. Tevin
-
-Backend structure/design
-POC (bonus!)
+* Backend structure/design
+* POC (bonus!)
 
 
 
